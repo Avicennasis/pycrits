@@ -59,8 +59,8 @@ class Email(Common):
 
     # Fields that are REQUIRED to be provided by the user
     # when creating a new object of type EMAIL
-    # This is odd because a name or any info bout the email
-    # isnt actually required...
+    # This is odd because a name or any info about the email
+    # isn't actually required...
     _default_fields = [
         ema.SOURCE,
         ema.DATE,

@@ -156,7 +156,7 @@ def access_token(crits_url=None, user_id=None, api_key=None, token_file=None):
      1. Use the value of the 'CRITS_ACCESS_TOKEN' environment variable.
      2. Use the concatenation of the 
              'CRITS_API_URL', 'CRITS_USER_ID' and 'CRITS_API_KEY' environment variables.
-     3. Use the first line of the file '$PWD/.crits' or ~/.crits'
+     3. Use the first line of the file '$PWD/.crits' or '~/.crits'
      4. Use the concatenation of the user_id and api_key parameters
      5. Use the first line of the file 'token_file'
 

@@ -61,5 +61,5 @@ class Sample(Common):
     # in the future.
     _default_fields = [
         sam.SOURCE,
-        sam.UPLOAD_TYPE,  #Must be either 'file' or 'metadata' but not currently checked by us
+        sam.UPLOAD_TYPE,  # Must be either 'file' or 'metadata' but not currently checked by us
     ]

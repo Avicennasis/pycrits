@@ -68,7 +68,7 @@ class critsInputError(critsAPIException):
 class critsAccessTokenError(critsAPIException):
 
     '''
-    Exception for when we the developer don't set a token before instantiating
+    Exception for when we the developers don't set a token before instantiating
     an object.
     '''
 
